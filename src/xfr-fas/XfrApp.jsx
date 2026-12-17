@@ -19,7 +19,7 @@ import {
 
 import { api } from "./api";
 import { startCamera, stopCamera, captureFrame, blobToFile } from "./camera";
-import "./xfr.css";
+import "./Xfr.css";
 import "./xfr-workflow.css";
 
 const LIVE_INTERVAL_MS = 2200;
